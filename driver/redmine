@@ -1,5 +1,17 @@
 Obtain the driver ko from the corresponding directory
 
+6.1.99 kernel base on:
+
+commit fee15752e3222f759d20871fff1e66989c3f1e88 (HEAD, tag: linux-6.1-stan-rkr5)
+Author: Jianlong Wang <jianlong.wang@rock-chips.com>
+Date:   Tue Dec 24 14:25:25 2024 +0800
+
+    arm64: dts: rockchip: rk3328-evb: enable analog_sound and hdmi_sound
+	    
+	Change-Id: I3e844247e03767e55a7ff82608eafb75158c3d81
+	Signed-off-by: Jianlong Wang <jianlong.wang@rock-chips.com>
+
+
 6.1.84 kernel base on:
 
 
